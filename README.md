@@ -94,27 +94,27 @@ go test ./...
 
 If everything goes well, it should output something along these lines:
 ```
-ok  	github.com/galaxy-digital/galaxychain-chain/app	0.033s
-?   	github.com/galaxy-digital/galaxychain-chain/cmd/cmdtest	[no test files]
-ok  	github.com/galaxy-digital/galaxychain-chain/cmd/galaxy	13.890s
-?   	github.com/galaxy-digital/galaxychain-chain/cmd/galaxy/metrics	[no test files]
-?   	github.com/galaxy-digital/galaxychain-chain/cmd/galaxy/tracing	[no test files]
-?   	github.com/galaxy-digital/galaxychain-chain/crypto	[no test files]
-?   	github.com/galaxy-digital/galaxychain-chain/debug	[no test files]
-?   	github.com/galaxy-digital/galaxychain-chain/ethapi	[no test files]
-?   	github.com/galaxy-digital/galaxychain-chain/eventcheck	[no test files]
-?   	github.com/galaxy-digital/galaxychain-chain/eventcheck/basiccheck	[no test files]
-?   	github.com/galaxy-digital/galaxychain-chain/eventcheck/gaspowercheck	[no test files]
-?   	github.com/galaxy-digital/galaxychain-chain/eventcheck/heavycheck	[no test files]
-?   	github.com/galaxy-digital/galaxychain-chain/eventcheck/parentscheck	[no test files]
-ok  	github.com/galaxy-digital/galaxychain-chain/evmcore	6.322s
-?   	github.com/galaxy-digital/galaxychain-chain/gossip	[no test files]
-?   	github.com/galaxy-digital/galaxychain-chain/gossip/emitter	[no test files]
-ok  	github.com/galaxy-digital/galaxychain-chain/gossip/filters	1.250s
-?   	github.com/galaxy-digital/galaxychain-chain/gossip/gasprice	[no test files]
-?   	github.com/galaxy-digital/galaxychain-chain/gossip/occuredtxs	[no test files]
-?   	github.com/galaxy-digital/galaxychain-chain/gossip/piecefunc	[no test files]
-ok  	github.com/galaxy-digital/galaxychain-chain/integration	21.640s
+ok  	github.com/idealbridgex/nova-chain/app	0.033s
+?   	github.com/idealbridgex/nova-chain/cmd/cmdtest	[no test files]
+ok  	github.com/idealbridgex/nova-chain/cmd/galaxy	13.890s
+?   	github.com/idealbridgex/nova-chain/cmd/galaxy/metrics	[no test files]
+?   	github.com/idealbridgex/nova-chain/cmd/galaxy/tracing	[no test files]
+?   	github.com/idealbridgex/nova-chain/crypto	[no test files]
+?   	github.com/idealbridgex/nova-chain/debug	[no test files]
+?   	github.com/idealbridgex/nova-chain/ethapi	[no test files]
+?   	github.com/idealbridgex/nova-chain/eventcheck	[no test files]
+?   	github.com/idealbridgex/nova-chain/eventcheck/basiccheck	[no test files]
+?   	github.com/idealbridgex/nova-chain/eventcheck/gaspowercheck	[no test files]
+?   	github.com/idealbridgex/nova-chain/eventcheck/heavycheck	[no test files]
+?   	github.com/idealbridgex/nova-chain/eventcheck/parentscheck	[no test files]
+ok  	github.com/idealbridgex/nova-chain/evmcore	6.322s
+?   	github.com/idealbridgex/nova-chain/gossip	[no test files]
+?   	github.com/idealbridgex/nova-chain/gossip/emitter	[no test files]
+ok  	github.com/idealbridgex/nova-chain/gossip/filters	1.250s
+?   	github.com/idealbridgex/nova-chain/gossip/gasprice	[no test files]
+?   	github.com/idealbridgex/nova-chain/gossip/occuredtxs	[no test files]
+?   	github.com/idealbridgex/nova-chain/gossip/piecefunc	[no test files]
+ok  	github.com/idealbridgex/nova-chain/integration	21.640s
 ```
 
 Also it is tested with [fuzzing](./FUZZING.md).

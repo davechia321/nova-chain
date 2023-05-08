@@ -5,8 +5,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/galaxy-digital/galaxychain-chain/utils/bits"
-	"github.com/galaxy-digital/galaxychain-chain/utils/fast"
+	"github.com/idealbridgex/nova-chain/utils/bits"
+	"github.com/idealbridgex/nova-chain/utils/fast"
 )
 
 func TestUint64Compact(t *testing.T) {

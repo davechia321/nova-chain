@@ -13,7 +13,7 @@ import (
 	"github.com/ethereum/go-ethereum/common"
 	"github.com/ethereum/go-ethereum/crypto"
 
-	"github.com/galaxy-digital/galaxychain-chain/inter/validatorpk"
+	"github.com/idealbridgex/nova-chain/inter/validatorpk"
 )
 
 var (

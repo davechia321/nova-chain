@@ -7,7 +7,7 @@ import (
 	"github.com/uber/jaeger-lib/metrics"
 	"gopkg.in/urfave/cli.v1"
 
-	"github.com/galaxy-digital/galaxychain-chain/tracing"
+	"github.com/idealbridgex/nova-chain/tracing"
 )
 
 var EnableFlag = cli.BoolFlag{

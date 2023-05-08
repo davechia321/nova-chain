@@ -11,16 +11,16 @@ import (
 	"github.com/ethereum/go-ethereum/core/vm"
 	ethparams "github.com/ethereum/go-ethereum/params"
 	"github.com/ethereum/go-ethereum/rlp"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis/evmwriter"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis/evmwriter"
+	"github.com/idealbridgex/nova-chain/inter"
 )
 
 const (
-	MainNetworkID   uint64 = 36
-	TestNetworkID   uint64 = 136
-	FakeNetworkID   uint64 = 236
+	MainNetworkID   uint64 = 350
+	TestNetworkID   uint64 = 351
+	FakeNetworkID   uint64 = 352
 	DefaultEventGas uint64 = 28000
 )
 

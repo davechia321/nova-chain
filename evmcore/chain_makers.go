@@ -28,8 +28,8 @@ import (
 	"github.com/ethereum/go-ethereum/ethdb"
 	"github.com/ethereum/go-ethereum/params"
 
-	galaxy "github.com/galaxy-digital/galaxychain-chain/galaxy"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
+	galaxy "github.com/idealbridgex/nova-chain/galaxy"
+	"github.com/idealbridgex/nova-chain/inter"
 )
 
 // BlockGen creates blocks for testing.

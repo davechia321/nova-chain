@@ -2,10 +2,10 @@ package gpos
 
 import (
 	"github.com/ethereum/go-ethereum/common"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
+	"github.com/idealbridgex/nova-chain/inter"
 
-	"github.com/galaxy-digital/galaxychain-chain/inter/validatorpk"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/nova-chain/inter/validatorpk"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 )
 
 type (

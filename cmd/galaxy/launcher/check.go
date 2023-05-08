@@ -11,13 +11,13 @@ import (
 	"github.com/ethereum/go-ethereum/crypto"
 	"github.com/ethereum/go-ethereum/log"
 	"github.com/ethereum/go-ethereum/rlp"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
-	"github.com/galaxy-digital/lachesis-base/kvdb/table"
-	"github.com/galaxy-digital/lachesis-base/utils/simplewlru"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/kvdb/table"
+	"github.com/idealbridgex/lachesis-base/utils/simplewlru"
 	"gopkg.in/urfave/cli.v1"
 
-	"github.com/galaxy-digital/galaxychain-chain/integration"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
+	"github.com/idealbridgex/nova-chain/integration"
+	"github.com/idealbridgex/nova-chain/inter"
 )
 
 var (

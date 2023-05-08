@@ -3,9 +3,9 @@ package emitter
 import (
 	"time"
 
-	"github.com/galaxy-digital/lachesis-base/emitter/ancestor"
-	"github.com/galaxy-digital/lachesis-base/hash"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/emitter/ancestor"
+	"github.com/idealbridgex/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 )
 
 // buildSearchStrategies returns a strategy for each parent search

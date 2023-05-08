@@ -5,10 +5,10 @@ import (
 
 	"github.com/ethereum/go-ethereum/common"
 	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/galaxy-digital/galaxychain-chain/logger"
+	"github.com/idealbridgex/nova-chain/logger"
 )
 
 func equalStorageReceipts(t *testing.T, expect, got types.Receipts) {

@@ -4,10 +4,10 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 	"github.com/stretchr/testify/require"
 
-	galaxy "github.com/galaxy-digital/galaxychain-chain/galaxy"
+	galaxy "github.com/idealbridgex/nova-chain/galaxy"
 )
 
 type TestBackend struct {

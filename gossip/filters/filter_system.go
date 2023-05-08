@@ -32,7 +32,7 @@ import (
 	"github.com/ethereum/go-ethereum/log"
 	"github.com/ethereum/go-ethereum/rpc"
 
-	"github.com/galaxy-digital/galaxychain-chain/evmcore"
+	"github.com/idealbridgex/nova-chain/evmcore"
 )
 
 // Type determines the kind of filter and is used to put the filter in to

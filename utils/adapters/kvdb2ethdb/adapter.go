@@ -2,7 +2,7 @@ package kvdb2ethdb
 
 import (
 	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/galaxy-digital/lachesis-base/kvdb"
+	"github.com/idealbridgex/lachesis-base/kvdb"
 )
 
 type Adapter struct {

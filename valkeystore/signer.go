@@ -5,8 +5,8 @@ import (
 
 	"github.com/ethereum/go-ethereum/crypto"
 
-	"github.com/galaxy-digital/galaxychain-chain/inter/validatorpk"
-	"github.com/galaxy-digital/galaxychain-chain/valkeystore/encryption"
+	"github.com/idealbridgex/nova-chain/inter/validatorpk"
+	"github.com/idealbridgex/nova-chain/valkeystore/encryption"
 )
 
 type SignerI interface {

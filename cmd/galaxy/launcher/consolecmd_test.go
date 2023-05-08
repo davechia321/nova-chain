@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/galaxy-digital/galaxychain-chain/integration/makegenesis"
+	"github.com/idealbridgex/nova-chain/integration/makegenesis"
 
 	"github.com/ethereum/go-ethereum/params"
 )

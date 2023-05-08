@@ -3,10 +3,10 @@ package emitter
 import (
 	"math"
 
-	"github.com/galaxy-digital/lachesis-base/emitter/ancestor"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/emitter/ancestor"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 
-	"github.com/galaxy-digital/galaxychain-chain/utils/piecefunc"
+	"github.com/idealbridgex/nova-chain/utils/piecefunc"
 )
 
 var (

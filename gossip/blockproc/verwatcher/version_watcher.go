@@ -8,11 +8,11 @@ import (
 
 	"github.com/ethereum/go-ethereum/core/types"
 
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis/driver"
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis/driver/driverpos"
-	"github.com/galaxy-digital/galaxychain-chain/logger"
-	"github.com/galaxy-digital/galaxychain-chain/utils/errlock"
-	"github.com/galaxy-digital/galaxychain-chain/version"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis/driver"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis/driver/driverpos"
+	"github.com/idealbridgex/nova-chain/logger"
+	"github.com/idealbridgex/nova-chain/utils/errlock"
+	"github.com/idealbridgex/nova-chain/version"
 )
 
 type VerWarcher struct {

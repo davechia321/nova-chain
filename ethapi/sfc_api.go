@@ -6,9 +6,9 @@ import (
 	"github.com/ethereum/go-ethereum/common"
 	"github.com/ethereum/go-ethereum/common/hexutil"
 	"github.com/ethereum/go-ethereum/log"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 
-	"github.com/galaxy-digital/galaxychain-chain/gossip/sfcapi"
+	"github.com/idealbridgex/nova-chain/gossip/sfcapi"
 )
 
 // PublicSfcAPI provides an API to access SFC related information.

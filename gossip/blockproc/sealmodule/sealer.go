@@ -3,11 +3,11 @@ package sealmodule
 import (
 	"math/big"
 
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
-	"github.com/galaxy-digital/lachesis-base/inter/pos"
-	"github.com/galaxy-digital/lachesis-base/lachesis"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/inter/pos"
+	"github.com/idealbridgex/lachesis-base/lachesis"
 
-	"github.com/galaxy-digital/galaxychain-chain/gossip/blockproc"
+	"github.com/idealbridgex/nova-chain/gossip/blockproc"
 )
 
 type GalaxyEpochsSealerModule struct{}

@@ -10,17 +10,17 @@ import (
 	"github.com/ethereum/go-ethereum/core/types"
 	"github.com/ethereum/go-ethereum/ethdb"
 	"github.com/ethereum/go-ethereum/trie"
-	"github.com/galaxy-digital/lachesis-base/hash"
-	"github.com/galaxy-digital/lachesis-base/kvdb"
-	"github.com/galaxy-digital/lachesis-base/kvdb/nokeyiserr"
-	"github.com/galaxy-digital/lachesis-base/kvdb/table"
-	"github.com/galaxy-digital/lachesis-base/utils/wlru"
+	"github.com/idealbridgex/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/kvdb"
+	"github.com/idealbridgex/lachesis-base/kvdb/nokeyiserr"
+	"github.com/idealbridgex/lachesis-base/kvdb/table"
+	"github.com/idealbridgex/lachesis-base/utils/wlru"
 	"github.com/syndtr/goleveldb/leveldb/opt"
 
-	"github.com/galaxy-digital/galaxychain-chain/logger"
-	"github.com/galaxy-digital/galaxychain-chain/topicsdb"
-	"github.com/galaxy-digital/galaxychain-chain/utils/adapters/kvdb2ethdb"
-	"github.com/galaxy-digital/galaxychain-chain/utils/rlpstore"
+	"github.com/idealbridgex/nova-chain/logger"
+	"github.com/idealbridgex/nova-chain/topicsdb"
+	"github.com/idealbridgex/nova-chain/utils/adapters/kvdb2ethdb"
+	"github.com/idealbridgex/nova-chain/utils/rlpstore"
 )
 
 const nominalSize uint = 1

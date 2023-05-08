@@ -5,14 +5,14 @@ import (
 	"sync/atomic"
 
 	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/galaxy-digital/lachesis-base/hash"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 
-	"github.com/galaxy-digital/galaxychain-chain/evmcore"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
-	"github.com/galaxy-digital/galaxychain-chain/utils/wgmutex"
-	"github.com/galaxy-digital/galaxychain-chain/valkeystore"
-	"github.com/galaxy-digital/galaxychain-chain/vecmt"
+	"github.com/idealbridgex/nova-chain/evmcore"
+	"github.com/idealbridgex/nova-chain/inter"
+	"github.com/idealbridgex/nova-chain/utils/wgmutex"
+	"github.com/idealbridgex/nova-chain/valkeystore"
+	"github.com/idealbridgex/nova-chain/vecmt"
 )
 
 // emitterWorld implements emitter.World interface

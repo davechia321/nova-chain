@@ -17,8 +17,8 @@ import (
 	"github.com/ethereum/go-ethereum/p2p/simulations"
 	"github.com/ethereum/go-ethereum/p2p/simulations/adapters"
 
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesisstore"
-	"github.com/galaxy-digital/galaxychain-chain/integration/makegenesis"
+	"github.com/idealbridgex/nova-chain/galaxy/genesisstore"
+	"github.com/idealbridgex/nova-chain/integration/makegenesis"
 )
 
 type topology func(net *simulations.Network, nodes []enode.ID)

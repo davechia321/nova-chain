@@ -2,7 +2,7 @@ package topicsdb
 
 import (
 	"github.com/ethereum/go-ethereum/common"
-	"github.com/galaxy-digital/lachesis-base/common/bigendian"
+	"github.com/idealbridgex/lachesis-base/common/bigendian"
 )
 
 const (

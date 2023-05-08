@@ -3,9 +3,9 @@ package parentscheck
 import (
 	"errors"
 
-	base "github.com/galaxy-digital/lachesis-base/eventcheck/parentscheck"
+	base "github.com/idealbridgex/lachesis-base/eventcheck/parentscheck"
 
-	"github.com/galaxy-digital/galaxychain-chain/inter"
+	"github.com/idealbridgex/nova-chain/inter"
 )
 
 var (

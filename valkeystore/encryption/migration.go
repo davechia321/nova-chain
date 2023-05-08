@@ -8,7 +8,7 @@ import (
 	"github.com/ethereum/go-ethereum/accounts/keystore"
 	"github.com/ethereum/go-ethereum/common"
 
-	"github.com/galaxy-digital/galaxychain-chain/inter/validatorpk"
+	"github.com/idealbridgex/nova-chain/inter/validatorpk"
 )
 
 type encryptedAccountKeyJSONV3 struct {

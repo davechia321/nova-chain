@@ -3,12 +3,12 @@ package emitter
 import (
 	"time"
 
-	"github.com/galaxy-digital/lachesis-base/emitter/ancestor"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
-	"github.com/galaxy-digital/lachesis-base/inter/pos"
+	"github.com/idealbridgex/lachesis-base/emitter/ancestor"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/inter/pos"
 
-	"github.com/galaxy-digital/galaxychain-chain/inter"
-	"github.com/galaxy-digital/galaxychain-chain/utils/piecefunc"
+	"github.com/idealbridgex/nova-chain/inter"
+	"github.com/idealbridgex/nova-chain/utils/piecefunc"
 )
 
 func scalarUpdMetric(diff idx.Event, weight pos.Weight, totalWeight pos.Weight) ancestor.Metric {

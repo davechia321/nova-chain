@@ -1,12 +1,12 @@
 package eventcheck
 
 import (
-	"github.com/galaxy-digital/galaxychain-chain/eventcheck/basiccheck"
-	"github.com/galaxy-digital/galaxychain-chain/eventcheck/epochcheck"
-	"github.com/galaxy-digital/galaxychain-chain/eventcheck/gaspowercheck"
-	"github.com/galaxy-digital/galaxychain-chain/eventcheck/heavycheck"
-	"github.com/galaxy-digital/galaxychain-chain/eventcheck/parentscheck"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
+	"github.com/idealbridgex/nova-chain/eventcheck/basiccheck"
+	"github.com/idealbridgex/nova-chain/eventcheck/epochcheck"
+	"github.com/idealbridgex/nova-chain/eventcheck/gaspowercheck"
+	"github.com/idealbridgex/nova-chain/eventcheck/heavycheck"
+	"github.com/idealbridgex/nova-chain/eventcheck/parentscheck"
+	"github.com/idealbridgex/nova-chain/inter"
 )
 
 // Checkers is collection of all the checkers

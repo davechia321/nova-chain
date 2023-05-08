@@ -3,7 +3,7 @@ package vecmt
 import (
 	"errors"
 
-	"github.com/galaxy-digital/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/hash"
 )
 
 // NoCheaters excludes events which are observed by selfParents as cheaters.

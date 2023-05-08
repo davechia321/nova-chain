@@ -6,14 +6,14 @@ import (
 	"github.com/ethereum/go-ethereum/crypto"
 	"github.com/ethereum/go-ethereum/node"
 	"github.com/ethereum/go-ethereum/p2p/simulations/adapters"
-	"github.com/galaxy-digital/lachesis-base/abft"
-	"github.com/galaxy-digital/lachesis-base/utils/cachescale"
+	"github.com/idealbridgex/lachesis-base/abft"
+	"github.com/idealbridgex/lachesis-base/utils/cachescale"
 	"github.com/status-im/keycard-go/hexutils"
 
-	"github.com/galaxy-digital/galaxychain-chain/gossip"
-	"github.com/galaxy-digital/galaxychain-chain/inter/validatorpk"
-	"github.com/galaxy-digital/galaxychain-chain/valkeystore"
-	"github.com/galaxy-digital/galaxychain-chain/vecmt"
+	"github.com/idealbridgex/nova-chain/gossip"
+	"github.com/idealbridgex/nova-chain/inter/validatorpk"
+	"github.com/idealbridgex/nova-chain/valkeystore"
+	"github.com/idealbridgex/nova-chain/vecmt"
 )
 
 var (

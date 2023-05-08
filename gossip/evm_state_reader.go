@@ -8,12 +8,12 @@ import (
 	"github.com/ethereum/go-ethereum/core/types"
 	"github.com/ethereum/go-ethereum/log"
 	"github.com/ethereum/go-ethereum/params"
-	"github.com/galaxy-digital/lachesis-base/hash"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 
-	"github.com/galaxy-digital/galaxychain-chain/evmcore"
-	"github.com/galaxy-digital/galaxychain-chain/gossip/gasprice"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
+	"github.com/idealbridgex/nova-chain/evmcore"
+	"github.com/idealbridgex/nova-chain/gossip/gasprice"
+	"github.com/idealbridgex/nova-chain/inter"
 )
 
 var (

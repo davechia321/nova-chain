@@ -22,10 +22,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 
-	galaxy "github.com/galaxy-digital/galaxychain-chain/galaxy"
-	"github.com/galaxy-digital/galaxychain-chain/utils/piecefunc"
+	galaxy "github.com/idealbridgex/nova-chain/galaxy"
+	"github.com/idealbridgex/nova-chain/utils/piecefunc"
 
 	"github.com/ethereum/go-ethereum/log"
 	"github.com/ethereum/go-ethereum/params"

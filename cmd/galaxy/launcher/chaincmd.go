@@ -7,8 +7,8 @@ import (
 	"github.com/ethereum/go-ethereum/log"
 	"gopkg.in/urfave/cli.v1"
 
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesisstore"
-	"github.com/galaxy-digital/galaxychain-chain/integration/makegenesis"
+	"github.com/idealbridgex/nova-chain/galaxy/genesisstore"
+	"github.com/idealbridgex/nova-chain/integration/makegenesis"
 )
 
 var (

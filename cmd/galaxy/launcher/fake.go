@@ -6,10 +6,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 	cli "gopkg.in/urfave/cli.v1"
 
-	"github.com/galaxy-digital/galaxychain-chain/integration/makegenesis"
+	"github.com/idealbridgex/nova-chain/integration/makegenesis"
 )
 
 // FakeNetFlag enables special testnet, where validators are automatically created

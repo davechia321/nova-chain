@@ -9,14 +9,14 @@ import (
 	"github.com/ethereum/go-ethereum/core/types"
 	"github.com/ethereum/go-ethereum/crypto"
 	"github.com/ethereum/go-ethereum/trie"
-	"github.com/galaxy-digital/lachesis-base/eventcheck/epochcheck"
-	"github.com/galaxy-digital/lachesis-base/eventcheck/queuedcheck"
-	"github.com/galaxy-digital/lachesis-base/hash"
-	"github.com/galaxy-digital/lachesis-base/inter/dag"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/eventcheck/epochcheck"
+	"github.com/idealbridgex/lachesis-base/eventcheck/queuedcheck"
+	"github.com/idealbridgex/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/inter/dag"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 
-	"github.com/galaxy-digital/galaxychain-chain/inter"
-	"github.com/galaxy-digital/galaxychain-chain/inter/validatorpk"
+	"github.com/idealbridgex/nova-chain/inter"
+	"github.com/idealbridgex/nova-chain/inter/validatorpk"
 )
 
 var (

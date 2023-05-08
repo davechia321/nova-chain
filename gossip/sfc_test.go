@@ -35,17 +35,17 @@ import (
 	"github.com/ethereum/go-ethereum/core/types"
 	"github.com/stretchr/testify/require"
 
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis/driver"
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis/driverauth"
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis/evmwriter"
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis/netinit"
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis/sfc"
-	"github.com/galaxy-digital/galaxychain-chain/gossip/contract/driver100"
-	"github.com/galaxy-digital/galaxychain-chain/gossip/contract/driverauth100"
-	"github.com/galaxy-digital/galaxychain-chain/gossip/contract/netinit100"
-	"github.com/galaxy-digital/galaxychain-chain/gossip/contract/sfc100"
-	"github.com/galaxy-digital/galaxychain-chain/logger"
-	"github.com/galaxy-digital/galaxychain-chain/utils"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis/driver"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis/driverauth"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis/evmwriter"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis/netinit"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis/sfc"
+	"github.com/idealbridgex/nova-chain/gossip/contract/driver100"
+	"github.com/idealbridgex/nova-chain/gossip/contract/driverauth100"
+	"github.com/idealbridgex/nova-chain/gossip/contract/netinit100"
+	"github.com/idealbridgex/nova-chain/gossip/contract/sfc100"
+	"github.com/idealbridgex/nova-chain/logger"
+	"github.com/idealbridgex/nova-chain/utils"
 )
 
 func TestSFC(t *testing.T) {

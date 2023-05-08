@@ -1,7 +1,7 @@
 package evmstore
 
 import (
-	"github.com/galaxy-digital/lachesis-base/utils/cachescale"
+	"github.com/idealbridgex/lachesis-base/utils/cachescale"
 	"github.com/syndtr/goleveldb/leveldb/opt"
 )
 

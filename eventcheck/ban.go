@@ -1,9 +1,9 @@
 package eventcheck
 
 import (
-	base "github.com/galaxy-digital/lachesis-base/eventcheck"
+	base "github.com/idealbridgex/lachesis-base/eventcheck"
 
-	"github.com/galaxy-digital/galaxychain-chain/eventcheck/epochcheck"
+	"github.com/idealbridgex/nova-chain/eventcheck/epochcheck"
 )
 
 var (

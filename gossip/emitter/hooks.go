@@ -4,12 +4,12 @@ import (
 	"time"
 
 	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/galaxy-digital/lachesis-base/emitter/ancestor"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
-	"github.com/galaxy-digital/lachesis-base/inter/pos"
+	"github.com/idealbridgex/lachesis-base/emitter/ancestor"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/inter/pos"
 
-	"github.com/galaxy-digital/galaxychain-chain/inter"
-	"github.com/galaxy-digital/galaxychain-chain/utils/adapters/vecmt2dagidx"
+	"github.com/idealbridgex/nova-chain/inter"
+	"github.com/idealbridgex/nova-chain/utils/adapters/vecmt2dagidx"
 )
 
 // OnNewEpoch should be called after each epoch change, and on startup

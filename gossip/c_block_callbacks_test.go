@@ -8,8 +8,8 @@ import (
 	"github.com/ethereum/go-ethereum/core/types"
 	"github.com/stretchr/testify/require"
 
-	"github.com/galaxy-digital/galaxychain-chain/logger"
-	"github.com/galaxy-digital/galaxychain-chain/utils"
+	"github.com/idealbridgex/nova-chain/logger"
+	"github.com/idealbridgex/nova-chain/utils"
 )
 
 func TestConsensusCallback(t *testing.T) {

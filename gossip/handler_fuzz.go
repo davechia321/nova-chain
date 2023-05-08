@@ -11,10 +11,10 @@ import (
 	"github.com/ethereum/go-ethereum/p2p"
 	"github.com/ethereum/go-ethereum/p2p/enode"
 
-	"github.com/galaxy-digital/galaxychain-chain/evmcore"
-	"github.com/galaxy-digital/galaxychain-chain/integration/makegenesis"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
-	"github.com/galaxy-digital/galaxychain-chain/utils"
+	"github.com/idealbridgex/nova-chain/evmcore"
+	"github.com/idealbridgex/nova-chain/integration/makegenesis"
+	"github.com/idealbridgex/nova-chain/inter"
+	"github.com/idealbridgex/nova-chain/utils"
 )
 
 const (

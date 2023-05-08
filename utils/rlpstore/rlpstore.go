@@ -2,8 +2,8 @@ package rlpstore
 
 import (
 	"github.com/ethereum/go-ethereum/rlp"
-	"github.com/galaxy-digital/galaxychain-chain/logger"
-	"github.com/galaxy-digital/lachesis-base/kvdb"
+	"github.com/idealbridgex/nova-chain/logger"
+	"github.com/idealbridgex/lachesis-base/kvdb"
 )
 
 type Helper struct {

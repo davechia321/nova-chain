@@ -1,12 +1,12 @@
 package vecmt
 
 import (
-	"github.com/galaxy-digital/lachesis-base/inter/dag"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
-	"github.com/galaxy-digital/lachesis-base/vecengine"
-	"github.com/galaxy-digital/lachesis-base/vecfc"
+	"github.com/idealbridgex/lachesis-base/inter/dag"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/vecengine"
+	"github.com/idealbridgex/lachesis-base/vecfc"
 
-	"github.com/galaxy-digital/galaxychain-chain/inter"
+	"github.com/idealbridgex/nova-chain/inter"
 )
 
 type CreationTimer interface {

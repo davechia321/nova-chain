@@ -3,7 +3,7 @@ language: go
 go:
   - 1.14.x
 
-go_import_path: github.com/galaxy-digital/galaxychain-chain
+go_import_path: github.com/idealbridgex/nova-chain
 
 cache:
   directories:

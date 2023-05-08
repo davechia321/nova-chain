@@ -4,11 +4,11 @@ import (
 	"errors"
 
 	"github.com/ethereum/go-ethereum/core/types"
-	base "github.com/galaxy-digital/lachesis-base/eventcheck/epochcheck"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	base "github.com/idealbridgex/lachesis-base/eventcheck/epochcheck"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 
-	galaxy "github.com/galaxy-digital/galaxychain-chain/galaxy"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
+	galaxy "github.com/idealbridgex/nova-chain/galaxy"
+	"github.com/idealbridgex/nova-chain/inter"
 )
 
 var (

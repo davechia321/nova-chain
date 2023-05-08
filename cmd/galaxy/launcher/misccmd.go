@@ -10,7 +10,7 @@ import (
 	"github.com/ethereum/go-ethereum/params"
 	"gopkg.in/urfave/cli.v1"
 
-	"github.com/galaxy-digital/galaxychain-chain/gossip"
+	"github.com/idealbridgex/nova-chain/gossip"
 )
 
 var (

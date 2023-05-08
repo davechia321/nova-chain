@@ -32,12 +32,12 @@ import (
 	notify "github.com/ethereum/go-ethereum/event"
 	"github.com/ethereum/go-ethereum/params"
 	"github.com/ethereum/go-ethereum/rpc"
-	"github.com/galaxy-digital/lachesis-base/kvdb/memorydb"
+	"github.com/idealbridgex/lachesis-base/kvdb/memorydb"
 	"github.com/syndtr/goleveldb/leveldb/opt"
 
-	"github.com/galaxy-digital/galaxychain-chain/evmcore"
-	"github.com/galaxy-digital/galaxychain-chain/integration/makegenesis"
-	"github.com/galaxy-digital/galaxychain-chain/topicsdb"
+	"github.com/idealbridgex/nova-chain/evmcore"
+	"github.com/idealbridgex/nova-chain/integration/makegenesis"
+	"github.com/idealbridgex/nova-chain/topicsdb"
 )
 
 type testBackend struct {

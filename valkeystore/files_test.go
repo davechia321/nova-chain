@@ -9,7 +9,7 @@ import (
 	"github.com/ethereum/go-ethereum/accounts/keystore"
 	"github.com/stretchr/testify/require"
 
-	"github.com/galaxy-digital/galaxychain-chain/valkeystore/encryption"
+	"github.com/idealbridgex/nova-chain/valkeystore/encryption"
 )
 
 func TestFileKeystoreAdd(t *testing.T) {

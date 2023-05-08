@@ -25,8 +25,8 @@ import (
 	"github.com/ethereum/go-ethereum/cmd/utils"
 	cli "gopkg.in/urfave/cli.v1"
 
-	"github.com/galaxy-digital/galaxychain-chain/debug"
-	"github.com/galaxy-digital/galaxychain-chain/flags"
+	"github.com/idealbridgex/nova-chain/debug"
+	"github.com/idealbridgex/nova-chain/flags"
 )
 
 // AppHelpFlagGroups is the application flags, grouped by functionality.

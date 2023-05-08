@@ -1,16 +1,16 @@
 package vecmt
 
 import (
-	"github.com/galaxy-digital/lachesis-base/hash"
-	"github.com/galaxy-digital/lachesis-base/inter/dag"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
-	"github.com/galaxy-digital/lachesis-base/inter/pos"
-	"github.com/galaxy-digital/lachesis-base/kvdb"
-	"github.com/galaxy-digital/lachesis-base/kvdb/table"
-	"github.com/galaxy-digital/lachesis-base/utils/cachescale"
-	"github.com/galaxy-digital/lachesis-base/utils/wlru"
-	"github.com/galaxy-digital/lachesis-base/vecengine"
-	"github.com/galaxy-digital/lachesis-base/vecfc"
+	"github.com/idealbridgex/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/inter/dag"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/inter/pos"
+	"github.com/idealbridgex/lachesis-base/kvdb"
+	"github.com/idealbridgex/lachesis-base/kvdb/table"
+	"github.com/idealbridgex/lachesis-base/utils/cachescale"
+	"github.com/idealbridgex/lachesis-base/utils/wlru"
+	"github.com/idealbridgex/lachesis-base/vecengine"
+	"github.com/idealbridgex/lachesis-base/vecfc"
 )
 
 // IndexCacheConfig - config for cache sizes of Engine

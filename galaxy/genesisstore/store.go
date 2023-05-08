@@ -1,12 +1,12 @@
 package genesisstore
 
 import (
-	"github.com/galaxy-digital/lachesis-base/kvdb"
-	"github.com/galaxy-digital/lachesis-base/kvdb/memorydb"
-	"github.com/galaxy-digital/lachesis-base/kvdb/table"
+	"github.com/idealbridgex/lachesis-base/kvdb"
+	"github.com/idealbridgex/lachesis-base/kvdb/memorydb"
+	"github.com/idealbridgex/lachesis-base/kvdb/table"
 
-	"github.com/galaxy-digital/galaxychain-chain/logger"
-	"github.com/galaxy-digital/galaxychain-chain/utils/rlpstore"
+	"github.com/idealbridgex/nova-chain/logger"
+	"github.com/idealbridgex/nova-chain/utils/rlpstore"
 )
 
 // Store is a node persistent storage working over physical key-value database.

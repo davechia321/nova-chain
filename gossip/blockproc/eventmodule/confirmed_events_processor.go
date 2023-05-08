@@ -1,8 +1,8 @@
 package eventmodule
 
 import (
-	"github.com/galaxy-digital/galaxychain-chain/gossip/blockproc"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
+	"github.com/idealbridgex/nova-chain/gossip/blockproc"
+	"github.com/idealbridgex/nova-chain/inter"
 )
 
 type ValidatorEventsModule struct{}

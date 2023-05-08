@@ -43,13 +43,13 @@ import (
 	"github.com/ethereum/go-ethereum/params"
 	"github.com/ethereum/go-ethereum/rlp"
 	"github.com/ethereum/go-ethereum/rpc"
-	"github.com/galaxy-digital/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/hash"
 	"github.com/tyler-smith/go-bip39"
 
-	"github.com/galaxy-digital/galaxychain-chain/evmcore"
-	galaxy "github.com/galaxy-digital/galaxychain-chain/galaxy"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
-	"github.com/galaxy-digital/galaxychain-chain/utils/gsignercache"
+	"github.com/idealbridgex/nova-chain/evmcore"
+	galaxy "github.com/idealbridgex/nova-chain/galaxy"
+	"github.com/idealbridgex/nova-chain/inter"
+	"github.com/idealbridgex/nova-chain/utils/gsignercache"
 )
 
 var (

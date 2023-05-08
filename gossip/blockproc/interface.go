@@ -3,11 +3,11 @@ package blockproc
 import (
 	"github.com/ethereum/go-ethereum/core/state"
 	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 
-	"github.com/galaxy-digital/galaxychain-chain/evmcore"
-	"github.com/galaxy-digital/galaxychain-chain/galaxy"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
+	"github.com/idealbridgex/nova-chain/evmcore"
+	"github.com/idealbridgex/nova-chain/galaxy"
+	"github.com/idealbridgex/nova-chain/inter"
 )
 
 type TxListener interface {

@@ -3,7 +3,7 @@ package inter
 import (
 	"time"
 
-	"github.com/galaxy-digital/lachesis-base/common/bigendian"
+	"github.com/idealbridgex/lachesis-base/common/bigendian"
 )
 
 type (

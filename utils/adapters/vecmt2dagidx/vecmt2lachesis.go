@@ -1,13 +1,13 @@
 package vecmt2dagidx
 
 import (
-	"github.com/galaxy-digital/lachesis-base/abft"
-	"github.com/galaxy-digital/lachesis-base/abft/dagidx"
-	"github.com/galaxy-digital/lachesis-base/hash"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
-	"github.com/galaxy-digital/lachesis-base/vecfc"
+	"github.com/idealbridgex/lachesis-base/abft"
+	"github.com/idealbridgex/lachesis-base/abft/dagidx"
+	"github.com/idealbridgex/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/vecfc"
 
-	"github.com/galaxy-digital/galaxychain-chain/vecmt"
+	"github.com/idealbridgex/nova-chain/vecmt"
 )
 
 type Adapter struct {

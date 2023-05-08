@@ -34,8 +34,8 @@ import (
 	"github.com/ethereum/go-ethereum/trie"
 	cli "gopkg.in/urfave/cli.v1"
 
-	"github.com/galaxy-digital/galaxychain-chain/gossip/evmstore/evmpruner"
-	"github.com/galaxy-digital/galaxychain-chain/integration"
+	"github.com/idealbridgex/nova-chain/gossip/evmstore/evmpruner"
+	"github.com/idealbridgex/nova-chain/integration"
 )
 
 var (

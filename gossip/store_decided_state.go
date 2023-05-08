@@ -2,11 +2,11 @@ package gossip
 
 import (
 	"github.com/ethereum/go-ethereum/log"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
-	"github.com/galaxy-digital/lachesis-base/inter/pos"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/inter/pos"
 
-	"github.com/galaxy-digital/galaxychain-chain/galaxy"
-	"github.com/galaxy-digital/galaxychain-chain/gossip/blockproc"
+	"github.com/idealbridgex/nova-chain/galaxy"
+	"github.com/idealbridgex/nova-chain/gossip/blockproc"
 )
 
 const sKey = "s"

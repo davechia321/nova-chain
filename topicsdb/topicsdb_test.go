@@ -9,11 +9,11 @@ import (
 
 	"github.com/ethereum/go-ethereum/common"
 	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
-	"github.com/galaxy-digital/lachesis-base/kvdb/memorydb"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/kvdb/memorydb"
 	"github.com/stretchr/testify/require"
 
-	"github.com/galaxy-digital/galaxychain-chain/logger"
+	"github.com/idealbridgex/nova-chain/logger"
 )
 
 // FindInBlocksAsync returns all log records of block range by pattern. 1st pattern element is an address.

@@ -19,15 +19,15 @@ import (
 	"github.com/ethereum/go-ethereum/params"
 	"gopkg.in/urfave/cli.v1"
 
-	"github.com/galaxy-digital/galaxychain-chain/cmd/galaxy/launcher/metrics"
-	"github.com/galaxy-digital/galaxychain-chain/cmd/galaxy/launcher/tracing"
-	"github.com/galaxy-digital/galaxychain-chain/debug"
-	"github.com/galaxy-digital/galaxychain-chain/flags"
-	"github.com/galaxy-digital/galaxychain-chain/gossip"
-	"github.com/galaxy-digital/galaxychain-chain/integration"
-	"github.com/galaxy-digital/galaxychain-chain/utils/errlock"
-	"github.com/galaxy-digital/galaxychain-chain/valkeystore"
-	_ "github.com/galaxy-digital/galaxychain-chain/version"
+	"github.com/idealbridgex/nova-chain/cmd/galaxy/launcher/metrics"
+	"github.com/idealbridgex/nova-chain/cmd/galaxy/launcher/tracing"
+	"github.com/idealbridgex/nova-chain/debug"
+	"github.com/idealbridgex/nova-chain/flags"
+	"github.com/idealbridgex/nova-chain/gossip"
+	"github.com/idealbridgex/nova-chain/integration"
+	"github.com/idealbridgex/nova-chain/utils/errlock"
+	"github.com/idealbridgex/nova-chain/valkeystore"
+	_ "github.com/idealbridgex/nova-chain/version"
 )
 
 const (

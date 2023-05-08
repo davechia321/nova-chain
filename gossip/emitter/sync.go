@@ -4,11 +4,11 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/galaxy-digital/lachesis-base/emitter/doublesign"
-	"github.com/galaxy-digital/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/emitter/doublesign"
+	"github.com/idealbridgex/lachesis-base/hash"
 
-	"github.com/galaxy-digital/galaxychain-chain/inter"
-	"github.com/galaxy-digital/galaxychain-chain/utils/errlock"
+	"github.com/idealbridgex/nova-chain/inter"
+	"github.com/idealbridgex/nova-chain/utils/errlock"
 )
 
 type syncStatus struct {

@@ -4,11 +4,11 @@ import (
 	"github.com/pkg/errors"
 	cli "gopkg.in/urfave/cli.v1"
 
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 
-	"github.com/galaxy-digital/galaxychain-chain/gossip/emitter"
-	"github.com/galaxy-digital/galaxychain-chain/integration/makegenesis"
-	"github.com/galaxy-digital/galaxychain-chain/inter/validatorpk"
+	"github.com/idealbridgex/nova-chain/gossip/emitter"
+	"github.com/idealbridgex/nova-chain/integration/makegenesis"
+	"github.com/idealbridgex/nova-chain/inter/validatorpk"
 )
 
 var validatorIDFlag = cli.UintFlag{

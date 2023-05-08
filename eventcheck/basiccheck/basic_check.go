@@ -5,10 +5,10 @@ import (
 	"math"
 
 	"github.com/ethereum/go-ethereum/core/types"
-	base "github.com/galaxy-digital/lachesis-base/eventcheck/basiccheck"
+	base "github.com/idealbridgex/lachesis-base/eventcheck/basiccheck"
 
-	"github.com/galaxy-digital/galaxychain-chain/evmcore"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
+	"github.com/idealbridgex/nova-chain/evmcore"
+	"github.com/idealbridgex/nova-chain/inter"
 )
 
 var (

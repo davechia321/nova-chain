@@ -12,8 +12,8 @@ import (
 	"github.com/ethereum/go-ethereum/node"
 	cli "gopkg.in/urfave/cli.v1"
 
-	"github.com/galaxy-digital/galaxychain-chain/inter/validatorpk"
-	"github.com/galaxy-digital/galaxychain-chain/valkeystore"
+	"github.com/idealbridgex/nova-chain/inter/validatorpk"
+	"github.com/idealbridgex/nova-chain/valkeystore"
 )
 
 func addFakeValidatorKey(ctx *cli.Context, key *ecdsa.PrivateKey, pubkey validatorpk.PubKey, valKeystore valkeystore.RawKeystoreI) {

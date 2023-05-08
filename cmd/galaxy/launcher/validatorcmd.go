@@ -13,9 +13,9 @@ import (
 	"github.com/ethereum/go-ethereum/crypto"
 	"gopkg.in/urfave/cli.v1"
 
-	"github.com/galaxy-digital/galaxychain-chain/inter/validatorpk"
-	"github.com/galaxy-digital/galaxychain-chain/valkeystore"
-	"github.com/galaxy-digital/galaxychain-chain/valkeystore/encryption"
+	"github.com/idealbridgex/nova-chain/inter/validatorpk"
+	"github.com/idealbridgex/nova-chain/valkeystore"
+	"github.com/idealbridgex/nova-chain/valkeystore/encryption"
 )
 
 var (

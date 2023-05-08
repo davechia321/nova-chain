@@ -6,16 +6,16 @@ import (
 	"sync/atomic"
 
 	"github.com/ethereum/go-ethereum/common"
-	"github.com/galaxy-digital/lachesis-base/gossip/dagprocessor"
-	"github.com/galaxy-digital/lachesis-base/hash"
-	"github.com/galaxy-digital/lachesis-base/inter/dag"
+	"github.com/idealbridgex/lachesis-base/gossip/dagprocessor"
+	"github.com/idealbridgex/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/inter/dag"
 
-	"github.com/galaxy-digital/galaxychain-chain/eventcheck"
-	"github.com/galaxy-digital/galaxychain-chain/eventcheck/epochcheck"
-	"github.com/galaxy-digital/galaxychain-chain/gossip/blockproc"
-	"github.com/galaxy-digital/galaxychain-chain/gossip/emitter"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
-	"github.com/galaxy-digital/galaxychain-chain/utils/concurrent"
+	"github.com/idealbridgex/nova-chain/eventcheck"
+	"github.com/idealbridgex/nova-chain/eventcheck/epochcheck"
+	"github.com/idealbridgex/nova-chain/gossip/blockproc"
+	"github.com/idealbridgex/nova-chain/gossip/emitter"
+	"github.com/idealbridgex/nova-chain/inter"
+	"github.com/idealbridgex/nova-chain/utils/concurrent"
 )
 
 var (

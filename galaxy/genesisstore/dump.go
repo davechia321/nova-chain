@@ -7,11 +7,11 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/galaxy-digital/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/hash"
 	"github.com/status-im/keycard-go/hexutils"
 
-	"github.com/galaxy-digital/galaxychain-chain/utils/iodb"
-	"github.com/galaxy-digital/galaxychain-chain/utils/ioread"
+	"github.com/idealbridgex/nova-chain/utils/iodb"
+	"github.com/idealbridgex/nova-chain/utils/ioread"
 )
 
 var (

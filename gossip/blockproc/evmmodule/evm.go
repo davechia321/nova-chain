@@ -9,11 +9,11 @@ import (
 	"github.com/ethereum/go-ethereum/core/types"
 	"github.com/ethereum/go-ethereum/log"
 
-	"github.com/galaxy-digital/galaxychain-chain/evmcore"
-	galaxy "github.com/galaxy-digital/galaxychain-chain/galaxy"
-	"github.com/galaxy-digital/galaxychain-chain/gossip/blockproc"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
-	"github.com/galaxy-digital/galaxychain-chain/utils"
+	"github.com/idealbridgex/nova-chain/evmcore"
+	galaxy "github.com/idealbridgex/nova-chain/galaxy"
+	"github.com/idealbridgex/nova-chain/gossip/blockproc"
+	"github.com/idealbridgex/nova-chain/inter"
+	"github.com/idealbridgex/nova-chain/utils"
 )
 
 type EVMModule struct{}

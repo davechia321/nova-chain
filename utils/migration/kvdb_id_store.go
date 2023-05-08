@@ -2,7 +2,7 @@ package migration
 
 import (
 	"github.com/ethereum/go-ethereum/log"
-	"github.com/galaxy-digital/lachesis-base/kvdb"
+	"github.com/idealbridgex/lachesis-base/kvdb"
 )
 
 // KvdbIDStore stores id

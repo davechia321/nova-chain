@@ -10,7 +10,7 @@ import (
 	"github.com/ethereum/go-ethereum/core/vm"
 	"github.com/ethereum/go-ethereum/params"
 
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis/driver"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis/driver"
 )
 
 var (

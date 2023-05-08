@@ -5,10 +5,10 @@ import (
 	"time"
 
 	"github.com/ethereum/go-ethereum/params"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 
-	galaxy "github.com/galaxy-digital/galaxychain-chain/galaxy"
-	"github.com/galaxy-digital/galaxychain-chain/inter/validatorpk"
+	galaxy "github.com/idealbridgex/nova-chain/galaxy"
+	"github.com/idealbridgex/nova-chain/inter/validatorpk"
 )
 
 // EmitIntervals is the configuration of emit intervals.

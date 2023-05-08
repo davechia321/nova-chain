@@ -24,9 +24,9 @@ import (
 	"github.com/ethereum/go-ethereum/core/state"
 	"github.com/ethereum/go-ethereum/log"
 
-	galaxy "github.com/galaxy-digital/galaxychain-chain/galaxy"
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
+	galaxy "github.com/idealbridgex/nova-chain/galaxy"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis"
+	"github.com/idealbridgex/nova-chain/inter"
 )
 
 // ApplyGenesis writes or updates the genesis block in db.

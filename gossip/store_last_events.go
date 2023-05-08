@@ -4,10 +4,10 @@ import (
 	"bytes"
 	"sort"
 
-	"github.com/galaxy-digital/lachesis-base/hash"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 
-	"github.com/galaxy-digital/galaxychain-chain/utils/concurrent"
+	"github.com/idealbridgex/nova-chain/utils/concurrent"
 )
 
 type sortedLastEvent []byte

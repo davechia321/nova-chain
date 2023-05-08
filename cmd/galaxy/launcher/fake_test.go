@@ -10,8 +10,8 @@ import (
 	"github.com/ethereum/go-ethereum/crypto"
 	"github.com/ethereum/go-ethereum/params"
 
-	"github.com/galaxy-digital/galaxychain-chain/integration/makegenesis"
-	"github.com/galaxy-digital/galaxychain-chain/inter/validatorpk"
+	"github.com/idealbridgex/nova-chain/integration/makegenesis"
+	"github.com/idealbridgex/nova-chain/inter/validatorpk"
 )
 
 func TestFakeNetFlag_NonValidator(t *testing.T) {

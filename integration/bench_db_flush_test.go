@@ -7,20 +7,20 @@ import (
 	"testing"
 
 	"github.com/ethereum/go-ethereum/common"
-	"github.com/galaxy-digital/lachesis-base/abft"
-	"github.com/galaxy-digital/lachesis-base/hash"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
-	"github.com/galaxy-digital/lachesis-base/kvdb"
-	"github.com/galaxy-digital/lachesis-base/kvdb/leveldb"
-	"github.com/galaxy-digital/lachesis-base/utils/cachescale"
+	"github.com/idealbridgex/lachesis-base/abft"
+	"github.com/idealbridgex/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/kvdb"
+	"github.com/idealbridgex/lachesis-base/kvdb/leveldb"
+	"github.com/idealbridgex/lachesis-base/utils/cachescale"
 	"github.com/syndtr/goleveldb/leveldb/opt"
 
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesisstore"
-	"github.com/galaxy-digital/galaxychain-chain/gossip"
-	"github.com/galaxy-digital/galaxychain-chain/integration/makegenesis"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
-	"github.com/galaxy-digital/galaxychain-chain/utils"
-	"github.com/galaxy-digital/galaxychain-chain/vecmt"
+	"github.com/idealbridgex/nova-chain/galaxy/genesisstore"
+	"github.com/idealbridgex/nova-chain/gossip"
+	"github.com/idealbridgex/nova-chain/integration/makegenesis"
+	"github.com/idealbridgex/nova-chain/inter"
+	"github.com/idealbridgex/nova-chain/utils"
+	"github.com/idealbridgex/nova-chain/vecmt"
 )
 
 func BenchmarkFlushDBs(b *testing.B) {

@@ -11,21 +11,21 @@ import (
 	"github.com/ethereum/go-ethereum/common"
 	"github.com/ethereum/go-ethereum/core/types"
 	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/galaxy-digital/lachesis-base/hash"
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 
-	galaxy "github.com/galaxy-digital/galaxychain-chain/galaxy"
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis"
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis/driver"
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis/driverauth"
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis/evmwriter"
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis/gpos"
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis/netinit"
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesis/sfc"
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesisstore"
-	"github.com/galaxy-digital/galaxychain-chain/inter"
-	"github.com/galaxy-digital/galaxychain-chain/inter/validatorpk"
-	futils "github.com/galaxy-digital/galaxychain-chain/utils"
+	galaxy "github.com/idealbridgex/nova-chain/galaxy"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis/driver"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis/driverauth"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis/evmwriter"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis/gpos"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis/netinit"
+	"github.com/idealbridgex/nova-chain/galaxy/genesis/sfc"
+	"github.com/idealbridgex/nova-chain/galaxy/genesisstore"
+	"github.com/idealbridgex/nova-chain/inter"
+	"github.com/idealbridgex/nova-chain/inter/validatorpk"
+	futils "github.com/idealbridgex/nova-chain/utils"
 )
 
 var (
@@ -59,46 +59,25 @@ func MakeGenesisStore() *genesisstore.Store {
 	var validatorAccounts = []ValidatorAccount{
 		// for mainnet
 		{
-			address:   "0xe716BBB8cBf4aDCdDD02E2aA6707BD96BAf96FC6",
-			validator: "04024a184d9de61463224785b1fb690e747443f0cf9911a83fe57ec6800b4859a612826288b1b1348ffdda609dfc0c0302b62f8632bb9b542605582f472ace443d",
+			address:   "0x35460fedd4ed303c98b8b49dd883a7998a8cd2f1",
+			validator: "04bc674c6f59cab3a40bb0edde06a4c8091a9418fe901f19e79808818de2a4affb9674dabff6461260442026b998654af7c1eec7cdbadb42a2cc9e7985d12ded73",
 		},
 		{
-			address:   "0x3e38b4a12Ff835d31574889F9CEe7709D73fA508",
-			validator: "04e8ab9dfece3373a80415312b624dd5041b1f500c9b7211c09b54cee655b368ade2b327333a7c824920815ae22748d83e424efa3f2a9481ab4721c16680c62700",
+			address:   "0x359189c7309ee0d0c9af199b0403f1f71b694732",
+			validator: "04853c43e375a31dd680cb3c2f83fbb581b3e9fed9435d098e37a9d4030a079cd6d7a861e28c7d6efecc79e6801d483470741bfd0fb5a4d1feef1ef4ac2917998d",
 		},
 		{
-			address:   "0x9fE7B52fC9310B98d45d5a925Fa056B6323dC9e3",
-			validator: "04b13364effc09c7e3e1105920e8cefe96d7319bbddd6ca392706ca2940e137411d2dfd14194134950411b7df1ba562c3d0eefa77d6d1741a55764bf3ecec7665b",
-		},
-		{
-			address:   "0xC14F3b064c9e21612Be5102a65ec315Ff7ee86c7",
-			validator: "04aea03416e786e4910a156ed8f20c74f995f6616ea54a67059d57294ff8c04b981cf887e4793a5e2f066f9528f796ede9854ebe64becc1437e104705c6ca5a0f8",
-		},
-
-		{
-			address:   "0xAA0F9213BE71F4a7330A721DBa1853500Ff2f940",
-			validator: "0492051c3ee2f7afdabff519647c47157be34057faa39956e6f347e861fda784a2268097a2026f8e7d2df350682952791184b5e94d80c051038530238534951a32",
-		},
-		{
-			address:   "0x123d3656F34a7b869B8C2f886D7Ec6DC6F83C546",
-			validator: "043c1e0d35e772e76d6f693cfb53619a6ec1b19ff4def8e970c0c3c2dd0e792ae0a91a9cd18b9c417eefa3724d8e1c27def9a106fd62704cf382813ce6d971d924",
-		},
-		{
-			address:   "0xF81ab1Ecf06ce556D6449798Ae5195fdD83335Aa",
-			validator: "04baef11c035f71fdae54dabfdd72c2752cfeb53dfa0e74aac70832c02ee984d7999dbbfe61e495ef6f37f89985ca8fc696198837d2d88cc411f0ca061683cca98",
-		},
-		{
-			address:   "0x3B68e62614ed908D5759695E85605fA1F71C638F",
-			validator: "04957365047fc52dc52333307c3a524e388f4913edb27d50219321807c94f74c48d08c78f8b966e943cf926b87167681aed19b5d281d458a47a13fc4ca815359ca",
+			address:   "0x35a617e3d9c1c3c085f1723beba4ca8c85912b51",
+			validator: "0495427757af24ff93100663197bb6d37633b94a39fd5d51b01b08366c5d9c0c83d083ecd2f25622e40ca0825baf8e75e8d4a59e5fa703108d169dd0626aa66176",
 		},
 	}
 
 	var initialAccounts = []string{
-		"0xAA80c682108F52D5E62450161484d3448349d1bc",
+		"0x35ce436687c28c5628481581154ac04acdba8dec",
 	}
 	num := len(validatorAccounts)
 
-	_total := int(4e8)
+	_total := int(1e9)
 	_validator := 0
 	_staker := int(1e6)
 	_initial := (_total - (_validator+_staker)*num) / len(initialAccounts)

@@ -9,7 +9,7 @@ import (
 	"github.com/ethereum/go-ethereum/metrics"
 	cli "gopkg.in/urfave/cli.v1"
 
-	"github.com/galaxy-digital/galaxychain-chain/metrics/prometheus"
+	"github.com/idealbridgex/nova-chain/metrics/prometheus"
 )
 
 var PrometheusEndpointFlag = cli.StringFlag{

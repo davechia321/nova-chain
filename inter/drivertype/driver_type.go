@@ -3,9 +3,9 @@ package drivertype
 import (
 	"math/big"
 
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
 
-	"github.com/galaxy-digital/galaxychain-chain/inter/validatorpk"
+	"github.com/idealbridgex/nova-chain/inter/validatorpk"
 )
 
 var (

@@ -18,22 +18,22 @@ import (
 	"github.com/ethereum/go-ethereum/node"
 	"github.com/ethereum/go-ethereum/p2p/enode"
 	"github.com/ethereum/go-ethereum/params"
-	"github.com/galaxy-digital/lachesis-base/abft"
-	"github.com/galaxy-digital/lachesis-base/hash"
-	"github.com/galaxy-digital/lachesis-base/utils/cachescale"
+	"github.com/idealbridgex/lachesis-base/abft"
+	"github.com/idealbridgex/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/utils/cachescale"
 	"github.com/naoina/toml"
 	"gopkg.in/urfave/cli.v1"
 
-	"github.com/galaxy-digital/galaxychain-chain/evmcore"
+	"github.com/idealbridgex/nova-chain/evmcore"
 
-	galaxy "github.com/galaxy-digital/galaxychain-chain/galaxy"
-	"github.com/galaxy-digital/galaxychain-chain/galaxy/genesisstore"
-	"github.com/galaxy-digital/galaxychain-chain/gossip"
-	"github.com/galaxy-digital/galaxychain-chain/gossip/gasprice"
-	"github.com/galaxy-digital/galaxychain-chain/integration"
-	"github.com/galaxy-digital/galaxychain-chain/integration/makegenesis"
-	futils "github.com/galaxy-digital/galaxychain-chain/utils"
-	"github.com/galaxy-digital/galaxychain-chain/vecmt"
+	galaxy "github.com/idealbridgex/nova-chain/galaxy"
+	"github.com/idealbridgex/nova-chain/galaxy/genesisstore"
+	"github.com/idealbridgex/nova-chain/gossip"
+	"github.com/idealbridgex/nova-chain/gossip/gasprice"
+	"github.com/idealbridgex/nova-chain/integration"
+	"github.com/idealbridgex/nova-chain/integration/makegenesis"
+	futils "github.com/idealbridgex/nova-chain/utils"
+	"github.com/idealbridgex/nova-chain/vecmt"
 )
 
 var (
@@ -91,7 +91,7 @@ var (
 	}
 
 	AllowedGalaxyGenesisHashes = map[uint64]hash.Hash{
-		galaxy.MainNetworkID: hash.HexToHash("0x9db595c3f282b6525e2c89a8479d6297d671d141dbc1d4eff93f0ef627eef1b3"), // real 0xa97be35f423207258c18624416d67950933456c9a549585b9517c2d81c42a0ce
+		galaxy.MainNetworkID: hash.HexToHash("0xf4355af24f1a203c3b1ce44f7a2ce8ad6ced21841a75218126cd202e6c442412"), // real 0xa97be35f423207258c18624416d67950933456c9a549585b9517c2d81c42a0ce
 		galaxy.TestNetworkID: hash.HexToHash("0xa654d6c01afe7d70b4b91f2777fba947f1b75c30297c3949a5f44d9b100b43ed"), // real 0x0774ccb0a820e486c3f435b805240f0ab8ceb79bf19af9617b548a28ce6ff9d2
 	}
 )

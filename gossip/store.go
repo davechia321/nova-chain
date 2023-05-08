@@ -5,17 +5,17 @@ import (
 	"time"
 
 	"github.com/ethereum/go-ethereum/log"
-	"github.com/galaxy-digital/lachesis-base/common/bigendian"
-	"github.com/galaxy-digital/lachesis-base/kvdb"
-	"github.com/galaxy-digital/lachesis-base/kvdb/flushable"
-	"github.com/galaxy-digital/lachesis-base/kvdb/memorydb"
-	"github.com/galaxy-digital/lachesis-base/kvdb/table"
-	"github.com/galaxy-digital/lachesis-base/utils/wlru"
+	"github.com/idealbridgex/lachesis-base/common/bigendian"
+	"github.com/idealbridgex/lachesis-base/kvdb"
+	"github.com/idealbridgex/lachesis-base/kvdb/flushable"
+	"github.com/idealbridgex/lachesis-base/kvdb/memorydb"
+	"github.com/idealbridgex/lachesis-base/kvdb/table"
+	"github.com/idealbridgex/lachesis-base/utils/wlru"
 
-	"github.com/galaxy-digital/galaxychain-chain/gossip/evmstore"
-	"github.com/galaxy-digital/galaxychain-chain/gossip/sfcapi"
-	"github.com/galaxy-digital/galaxychain-chain/logger"
-	"github.com/galaxy-digital/galaxychain-chain/utils/rlpstore"
+	"github.com/idealbridgex/nova-chain/gossip/evmstore"
+	"github.com/idealbridgex/nova-chain/gossip/sfcapi"
+	"github.com/idealbridgex/nova-chain/logger"
+	"github.com/idealbridgex/nova-chain/utils/rlpstore"
 )
 
 // Store is a node persistent storage working over physical key-value database.

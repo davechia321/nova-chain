@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 
 	"github.com/ethereum/go-ethereum/log"
-	"github.com/galaxy-digital/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/hash"
 )
 
 func openEventFile(path string, isSyncMode bool) *os.File {

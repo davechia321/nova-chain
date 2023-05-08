@@ -22,7 +22,7 @@ import (
 	"github.com/ethereum/go-ethereum/p2p/enode"
 	"github.com/ethereum/go-ethereum/rlp"
 
-	"github.com/galaxy-digital/galaxychain-chain/evmcore"
+	"github.com/idealbridgex/nova-chain/evmcore"
 )
 
 // enrEntry is the ENR entry which advertises `eth` protocol on the discovery.

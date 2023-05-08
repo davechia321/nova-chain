@@ -1,10 +1,10 @@
 package parentlesscheck
 
 import (
-	"github.com/galaxy-digital/lachesis-base/eventcheck/epochcheck"
-	"github.com/galaxy-digital/lachesis-base/eventcheck/queuedcheck"
-	"github.com/galaxy-digital/lachesis-base/hash"
-	"github.com/galaxy-digital/lachesis-base/inter/dag"
+	"github.com/idealbridgex/lachesis-base/eventcheck/epochcheck"
+	"github.com/idealbridgex/lachesis-base/eventcheck/queuedcheck"
+	"github.com/idealbridgex/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/inter/dag"
 )
 
 type Checker struct {

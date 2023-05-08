@@ -1,12 +1,12 @@
 package evmstore
 
 import (
-	"github.com/galaxy-digital/lachesis-base/hash"
-	"github.com/galaxy-digital/lachesis-base/kvdb"
+	"github.com/idealbridgex/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/kvdb"
 	"github.com/syndtr/goleveldb/leveldb/opt"
 
-	"github.com/galaxy-digital/galaxychain-chain/evmcore"
-	galaxy "github.com/galaxy-digital/galaxychain-chain/galaxy"
+	"github.com/idealbridgex/nova-chain/evmcore"
+	galaxy "github.com/idealbridgex/nova-chain/galaxy"
 )
 
 func (s *Store) applyRawEvmItems(db kvdb.Iteratee) (err error) {

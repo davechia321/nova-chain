@@ -34,7 +34,7 @@ import (
 	"github.com/ethereum/go-ethereum/metrics"
 	"github.com/ethereum/go-ethereum/params"
 
-	"github.com/galaxy-digital/galaxychain-chain/utils/gsignercache"
+	"github.com/idealbridgex/nova-chain/utils/gsignercache"
 )
 
 const (

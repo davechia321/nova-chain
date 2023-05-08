@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/galaxy-digital/galaxychain-chain/cmd/galaxy/launcher"
+	"github.com/idealbridgex/nova-chain/cmd/galaxy/launcher"
 )
 
 func main() {

@@ -29,7 +29,7 @@ generate genesis
 
 ### run mainnet
 ```shell
-./build/galaxy --genesis d:/glxy/genesis.g --datadir d:/glxy/mainnet --validator.id 0 --validator.pubkey 0xc0042ddbf4fda4bfefbb4368e3c0626faacfeb9319d08588cdb1a414eee7870ebc4c806aed6c5b01c2b2de5c60ba1cf98510dd4bcaecd56ad2dadc3c976279003797  --validator.password 123456789
+./build/galaxy --genesis d:/glxy/genesis.g --datadir d:/glxy/mainnet --validator.id 0 --validator.pubkey 0xc004bc674c6f59cab3a40bb0edde06a4c8091a9418fe901f19e79808818de2a4affb9674dabff6461260442026b998654af7c1eec7cdbadb42a2cc9e7985d12ded73  --validator.password D:\\glxy\\pass
 ```
 
 ```shell

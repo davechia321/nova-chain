@@ -9,12 +9,12 @@ import (
 	"fmt"
 	"sync/atomic"
 
-	"github.com/galaxy-digital/lachesis-base/inter/idx"
-	"github.com/galaxy-digital/lachesis-base/kvdb"
-	"github.com/galaxy-digital/lachesis-base/kvdb/skiperrors"
-	"github.com/galaxy-digital/lachesis-base/kvdb/table"
+	"github.com/idealbridgex/lachesis-base/inter/idx"
+	"github.com/idealbridgex/lachesis-base/kvdb"
+	"github.com/idealbridgex/lachesis-base/kvdb/skiperrors"
+	"github.com/idealbridgex/lachesis-base/kvdb/table"
 
-	"github.com/galaxy-digital/galaxychain-chain/logger"
+	"github.com/idealbridgex/nova-chain/logger"
 )
 
 var (

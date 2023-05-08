@@ -3,10 +3,10 @@ package iodb
 import (
 	"io"
 
-	"github.com/galaxy-digital/lachesis-base/common/bigendian"
-	"github.com/galaxy-digital/lachesis-base/kvdb"
+	"github.com/idealbridgex/lachesis-base/common/bigendian"
+	"github.com/idealbridgex/lachesis-base/kvdb"
 
-	"github.com/galaxy-digital/galaxychain-chain/utils/ioread"
+	"github.com/idealbridgex/nova-chain/utils/ioread"
 )
 
 func Write(writer io.Writer, db kvdb.Iteratee) error {

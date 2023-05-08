@@ -30,10 +30,10 @@ import (
 	"github.com/ethereum/go-ethereum/core/types"
 	"github.com/ethereum/go-ethereum/crypto"
 	"github.com/ethereum/go-ethereum/params"
-	"github.com/galaxy-digital/lachesis-base/kvdb/table"
+	"github.com/idealbridgex/lachesis-base/kvdb/table"
 
-	"github.com/galaxy-digital/galaxychain-chain/topicsdb"
-	"github.com/galaxy-digital/galaxychain-chain/utils/adapters/ethdb2kvdb"
+	"github.com/idealbridgex/nova-chain/topicsdb"
+	"github.com/idealbridgex/nova-chain/utils/adapters/ethdb2kvdb"
 )
 
 func testConfig() Config {

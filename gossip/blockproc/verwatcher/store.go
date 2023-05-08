@@ -1,9 +1,9 @@
 package verwatcher
 
 import (
-	"github.com/galaxy-digital/lachesis-base/kvdb"
+	"github.com/idealbridgex/lachesis-base/kvdb"
 
-	"github.com/galaxy-digital/galaxychain-chain/logger"
+	"github.com/idealbridgex/nova-chain/logger"
 )
 
 // Store is a node persistent storage working over physical key-value database.

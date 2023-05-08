@@ -1,8 +1,8 @@
 package cser
 
 import (
-	"github.com/galaxy-digital/galaxychain-chain/utils/bits"
-	"github.com/galaxy-digital/galaxychain-chain/utils/fast"
+	"github.com/idealbridgex/nova-chain/utils/bits"
+	"github.com/idealbridgex/nova-chain/utils/fast"
 )
 
 func MarshalBinaryAdapter(marshalCser func(*Writer) error) ([]byte, error) {

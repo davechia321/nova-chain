@@ -3,7 +3,7 @@ package concurrent
 import (
 	"sync"
 
-	"github.com/galaxy-digital/lachesis-base/hash"
+	"github.com/idealbridgex/lachesis-base/hash"
 )
 
 type EventsSet struct {
